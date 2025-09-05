@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <link id="favicon" rel="icon" href="./images/fingerprint.png" type="image/x-icon">
+  <meta name="theme-color" content="#4a8cff">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>All CTS Scanner Files</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+  <header>
+    <i class="fas fa-archive"></i> All CTS Scanner Files
+    <button class="theme-toggle" id="themeToggle">
+      <i class="fas fa-moon"></i>
+    </button>
+  </header>
+
+  <div class="container" id="fileContainer">
+    <!-- Cards will be added dynamically -->
+  </div>
+
+  <!-- Modal -->
+  <div id="infoModal" class="modal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <div class="modal-icon" id="modalIcon"></div>
+        <h2 id="modalTitle">File Information</h2>
+      </div>
+      <div class="modal-body">
+        <div class="modal-description" id="modalDescription"></div>
+
+        <div class="modal-details">
+          <div class="detail-item">
+            <div class="detail-label">File Type</div>
+            <div class="detail-value" id="modalType"></div>
+          </div>
+          <div class="detail-item">
+            <div class="detail-label">File Size</div>
+            <div class="detail-value" id="modalSize"></div>
+          </div>
+        </div>
+
+        <button class="close-btn" id="closeModal">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- <footer class="simple-footer">
+    <div class="footer-content">
+      <span class="copyright">&copy; 2023 Scanner Files. All rights reserved.</span>
+      <span class="maker">Created by Scanner Solutions</span>
+    </div>
+  </footer> -->
+  <footer class="simple-footer">
+    <div class="footer-content">
+      <span class="copyright">
+        &copy; 2024 to <span id="currentYear"></span> Scanner Files. All rights reserved | </span> <span
+        class="maker">Created with <i style="color: #92dd1a;" class="fa fa-heart fa-beat" aria-hidden="true"></i> by
+        <a href="https://pujyavardatt.netlify.app/" class="creator-link" target="_blank" rel="noopener">
+          PUJYAVAR
+        </a>
+      </span>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("currentYear").textContent = new Date().getFullYear();
+  </script>
+
+
+
+  <script src="./js/script.js"></script>
+</body>
+
+</html>
